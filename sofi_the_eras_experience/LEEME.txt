@@ -1,0 +1,10 @@
+SOFI — THE ERAS EXPERIENCE
+
+1. Descomprime el ZIP.
+2. Abre index.html para probar la página.
+3. Necesita internet para cargar Google Fonts, las portadas/reproductores oficiales de Spotify y la imagen editorial.
+4. Spotify puede pedir iniciar sesión y no permite reproducción automática. Sofi debe pulsar Play.
+5. La carta es editable: busca "Querida Sofi" dentro de index.html y cambia el texto para que suene más personal.
+6. Puedes publicar gratis en Vercel o Netlify. Sube el contenido de esta carpeta.
+
+Es una página fan-made y no oficial.

@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#160d27">
+<title>Sofi — The Eras Experience ✦</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--pink:#ffc6e5;--lilac:#d5c4ff;--gold:#f4dba7;--ink:#170d28;--glass:rgba(255,255,255,.09)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#130c21;color:#fff8ff;font-family:'DM Sans',sans-serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;z-index:-3;background:radial-gradient(ellipse at 12% 20%,#61366e 0,transparent 35%),radial-gradient(ellipse at 90% 55%,#45306e 0,transparent 34%),linear-gradient(145deg,#10091d,#251438 55%,#120b20)}
+#stars{position:fixed;inset:0;z-index:-1;pointer-events:none;overflow:hidden}.star{position:absolute;color:#fff0d2;opacity:.65;animation:twinkle 2.8s ease-in-out infinite alternate}@keyframes twinkle{to{opacity:.12;transform:scale(.55) rotate(35deg)}}
+.noise{position:fixed;inset:0;pointer-events:none;z-index:20;opacity:.035;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.6'/%3E%3C/svg%3E")}
+#intro{position:fixed;inset:0;z-index:50;display:grid;place-items:center;text-align:center;padding:25px;background:radial-gradient(circle at 50% 40%,#5c3475,#160d27 68%);transition:opacity 1s,visibility 1s}
+#intro.hide{opacity:0;visibility:hidden}.introbox{max-width:680px}.intro-kicker{letter-spacing:5px;text-transform:uppercase;color:#f7c9e6;font-size:10px}
+.intro-title{font:600 clamp(58px,12vw,112px)/.88 'Cormorant Garamond',serif;margin:25px 0;background:linear-gradient(100deg,#fff,#ffc4e4,#d5c4ff);-webkit-background-clip:text;color:transparent}
+.introbox p{color:#eadcf2;line-height:1.8;font-size:14px;margin:0 auto 28px;max-width:480px}
+button,.btn{font:700 11px 'DM Sans';letter-spacing:1.5px;border:0;border-radius:99px;padding:15px 24px;background:linear-gradient(110deg,#ffd2e9,#cbb9ff);color:#27152e;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:9px;box-shadow:0 8px 35px #e9a9db44;transition:.25s}
+button:hover,.btn:hover{transform:translateY(-3px);box-shadow:0 12px 38px #e9a9db77}
+nav{position:fixed;z-index:15;top:0;left:0;right:0;display:flex;align-items:center;justify-content:space-between;padding:15px 6%;background:#160d27b8;backdrop-filter:blur(16px);border-bottom:1px solid #ffffff18}
+.logo{font:600 24px 'Cormorant Garamond';letter-spacing:2px;color:#ffd5eb}.navlinks{display:flex;gap:24px}.navlinks a{font-size:10px;letter-spacing:1.5px;color:#f4e8f8;text-decoration:none}.navlinks a:hover{color:var(--pink)}
+.hero{min-height:100svh;display:flex;align-items:center;justify-content:center;text-align:center;padding:120px 22px 80px;position:relative;isolation:isolate}
+.hero:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,#160c2a55,#180d29aa 75%,#170d27),url('https://media.gq-magazine.co.uk/photos/66220be6cf093b78028d2594/3:2/w_1600,h_1067,c_limit/taylor-swift-best-album-ranking-hp.jpg') center 35%/cover;opacity:.42;mask-image:linear-gradient(to bottom,black 40%,transparent 100%)}
+.hero-content{max-width:900px}.eyebrow{text-transform:uppercase;letter-spacing:5px;color:#f6c8e7;font-size:10px}
+h1{font:600 clamp(72px,14vw,160px)/.78 'Cormorant Garamond',serif;margin:27px 0 20px;background:linear-gradient(100deg,#fff,#ffc4e4 55%,#d6c6ff);-webkit-background-clip:text;color:transparent;text-shadow:0 0 60px #efadd633}
+.hero p{max-width:590px;margin:0 auto 28px;color:#f0e5f3;line-height:1.9;font-size:14px}
+.hero-tag{display:inline-block;border:1px solid #ffffff38;border-radius:99px;padding:8px 15px;color:#f5d9ee;font-size:9px;letter-spacing:2px;margin-bottom:20px}
+.scrollhint{margin-top:65px;color:#d7c4df;font-size:9px;letter-spacing:3px}
+section{max-width:1220px;margin:auto;padding:100px 6%}
+.kicker{text-align:center;text-transform:uppercase;letter-spacing:4px;font-size:9px;color:#f4bfdc}
+h2{text-align:center;font:600 clamp(42px,6vw,68px)/.98 'Cormorant Garamond',serif;margin:13px 0;color:#fff1fa}
+.lead{text-align:center;max-width:650px;margin:0 auto 42px;color:#dacbe4;font-size:13px;line-height:1.8}
+.divider{height:1px;max-width:180px;margin:20px auto 0;background:linear-gradient(90deg,transparent,#efb9df,transparent)}
+.feature{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:center}
+.feature-photo{min-height:430px;border-radius:28px;overflow:hidden;position:relative;background:url('https://media.gq-magazine.co.uk/photos/66220be6cf093b78028d2594/3:2/w_1200,h_800,c_limit/taylor-swift-best-album-ranking-hp.jpg') center/cover;box-shadow:0 25px 65px #0006;border:1px solid #ffffff30}
+.feature-photo:after{content:"THE ERAS";position:absolute;bottom:22px;left:24px;font:600 38px 'Cormorant Garamond';letter-spacing:5px;text-shadow:0 2px 15px #000}
+.feature-copy h3{font:600 42px 'Cormorant Garamond';color:#ffe0f0;margin:0 0 12px}.feature-copy p{font-size:13px;line-height:1.9;color:#dfd1e7}
+.pill{display:inline-block;border:1px solid #ffffff30;border-radius:99px;padding:8px 12px;margin:5px 5px 0 0;color:#f7d8ee;font-size:9px;letter-spacing:1px}
+.album-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.album{border:1px solid #ffffff24;background:linear-gradient(145deg,#ffffff13,#ffffff06);padding:10px;border-radius:18px;transition:.28s;overflow:hidden}
+.album:hover{transform:translateY(-6px);border-color:#f3c6e5;box-shadow:0 15px 35px #0004}
+.album .meta{padding:12px 7px 7px}.album h3{font:600 24px 'Cormorant Garamond';margin:0;color:#ffdfef}.album p{font-size:9px;color:#cdbbd9;letter-spacing:1.3px;margin:4px 0 0;text-transform:uppercase}
+.album iframe{display:block;width:100%;height:152px;border:0;border-radius:12px}
+.music-panel{display:grid;grid-template-columns:.85fr 1.15fr;gap:25px;align-items:center;padding:25px;border-radius:28px;background:linear-gradient(130deg,#f7b7d51c,#c8b3ff16);border:1px solid #ffffff2b;box-shadow:0 20px 55px #0003}
+.music-art{min-height:320px;border-radius:20px;background:url('https://media.gq-magazine.co.uk/photos/66220be6cf093b78028d2594/3:2/w_900,h_600,c_limit/taylor-swift-best-album-ranking-hp.jpg') center/cover;position:relative;overflow:hidden}
+.music-art:after{content:"LOVER ERA";position:absolute;bottom:18px;left:18px;font:600 29px 'Cormorant Garamond';letter-spacing:3px;text-shadow:0 2px 15px #000}
+.music-info h3{font:600 46px 'Cormorant Garamond';margin:0;color:#ffe0f0}.music-info .artist{color:#e9c9e2;font-size:11px;letter-spacing:2px;text-transform:uppercase;margin:4px 0 18px}.music-info p{font-size:13px;line-height:1.8;color:#e0d2e9;margin-bottom:20px}.spotify{width:100%;height:152px;border:0;border-radius:14px}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.glass{border:1px solid #ffffff24;background:var(--glass);border-radius:24px;padding:28px}
+.glass h3{font:600 34px 'Cormorant Garamond';margin:0 0 10px;color:#ffe0f0}.glass p{font-size:13px;line-height:1.8;color:#dfd1e7}
+.quiz-question{font-size:16px;color:#fff;margin:15px 0}.answers{display:grid;gap:9px}.answer{width:100%;text-align:left;background:#ffffff12;color:#fff;border:1px solid #ffffff2c;border-radius:12px;padding:12px 14px;box-shadow:none;letter-spacing:0;font-size:12px}.answer:hover{background:#e8afd833}.answer:disabled{cursor:default;transform:none}
+#quiz-msg{min-height:38px;color:#ffd4e9;font-size:12px;line-height:1.6;margin-top:12px}
+.polaroids{display:flex;gap:14px;justify-content:center;align-items:center;padding:18px 0 8px}.polaroid{background:#fff8f2;color:#382744;width:44%;max-width:200px;padding:10px 10px 18px;box-shadow:0 12px 25px #0005;transform:rotate(-5deg)}.polaroid:nth-child(2){transform:rotate(5deg);margin-top:25px}.polaroid .fakephoto{height:145px;display:grid;place-items:center;font-size:40px;background:linear-gradient(140deg,#eeb5d5,#bba6df,#f2d4c7)}.polaroid span{display:block;text-align:center;font:italic 20px 'Cormorant Garamond';padding-top:10px}
+.letter-wrap{max-width:800px;margin:auto}.envelope{margin:0 auto 20px;width:170px;height:110px;position:relative;cursor:pointer;filter:drop-shadow(0 12px 20px #0005);transition:.3s}.env-body{position:absolute;inset:0;background:#e8b8d8;border-radius:8px;clip-path:polygon(0 0,100% 0,100% 100%,0 100%)}.env-flap{position:absolute;inset:0;background:#f5d6e9;clip-path:polygon(0 0,100% 0,50% 62%);transform-origin:top;transition:.6s;z-index:2}.env-heart{position:absolute;z-index:3;top:36px;left:70px;color:#9a5488;font-size:27px}.envelope.open .env-flap{transform:rotateX(180deg);opacity:.3}
+.letter{display:none;background:linear-gradient(145deg,#fff9fc,#f2e8fb);color:#3a2847;padding:clamp(25px,6vw,52px);border-radius:10px 28px 10px 28px;box-shadow:0 20px 60px #0005}.letter.show{display:block;animation:rise .7s ease}@keyframes rise{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
+.letter h3{font:600 38px 'Cormorant Garamond';margin:0 0 15px}.letter p{font:17px/1.9 'Cormorant Garamond';margin:12px 0}.letter .sign{text-align:right;font:italic 23px 'Cormorant Garamond';margin-top:25px}
+.secretbox{max-width:650px;margin:25px auto 0;text-align:center;padding:28px;border:1px dashed #f1c1e1;border-radius:22px;background:#ffffff0b;display:none}.secretbox.show{display:block;animation:rise .7s}.secretbox h3{font:600 36px 'Cormorant Garamond';color:#ffe1f1}
+footer{text-align:center;padding:55px 20px 35px;color:#cdbbd9;font-size:10px;letter-spacing:1.4px}footer strong{display:block;font:600 27px 'Cormorant Garamond';color:#ffdaed;margin-bottom:8px}
+#toast{position:fixed;bottom:24px;left:50%;transform:translate(-50%,20px);opacity:0;pointer-events:none;background:#f8d5e9;color:#301a39;border-radius:99px;padding:12px 18px;font-size:11px;z-index:60;transition:.3s}#toast.show{opacity:1;transform:translate(-50%,0)}
+@media(max-width:900px){.album-grid{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:650px){nav{padding:13px 5%}.navlinks{gap:10px}.navlinks a{font-size:8px}.logo{font-size:20px}.feature,.music-panel,.two-col{grid-template-columns:1fr}.feature-photo{min-height:270px}.album-grid{grid-template-columns:repeat(2,1fr)}section{padding:75px 5%}.music-art{min-height:250px}.glass{padding:22px}}
+@media(max-width:380px){.album-grid{grid-template-columns:1fr 1fr;gap:9px}.album iframe{height:140px}.navlinks a{letter-spacing:.5px}}
+</style>
+</head>
+<body>
+<div id="stars"></div><div class="noise"></div>
+<div id="intro">
+ <div class="introbox">
+  <div class="intro-kicker">A special invitation · just for you</div>
+  <div class="intro-title">Sofi's<br>own era.</div>
+  <p>Un pequeño universo inspirado en las canciones, los colores y las historias que tanto te gustan. Esta noche, el spotlight es tuyo.</p>
+  <button onclick="enterExperience()">OPEN YOUR SURPRISE ✦</button>
+ </div>
+</div>
+<nav><div class="logo">SOFI ✦</div><div class="navlinks"><a href="#eras">THE ERAS</a><a href="#music">MUSIC</a><a href="#quiz">QUIZ</a><a href="#letter">LETTER</a></div></nav>
+<header class="hero">
+ <div class="hero-content">
+  <div class="hero-tag">✦ THE ERAS EXPERIENCE · A GIFT FOR SOFI ✦</div>
+  <div class="eyebrow">Every era tells a story</div>
+  <h1>Welcome<br>to your era.</h1>
+  <p>Hay artistas que hacen música y artistas que crean universos. Este pequeño viaje es para alguien que sabe encontrar magia en cada canción. Sofi, esta experiencia es para ti. ♡</p>
+  <a class="btn" href="#eras">LET THE STORY BEGIN ↓</a>
+  <div class="scrollhint">SCROLL SLOWLY · THERE ARE LITTLE SURPRISES ✧</div>
+ </div>
+</header>
+<section>
+ <div class="feature">
+  <div class="feature-photo" role="img" aria-label="Collage editorial de portadas de álbumes de Taylor Swift"></div>
+  <div class="feature-copy"><div class="kicker" style="text-align:left">The story so far</div><h3>More than music.<br>A whole universe.</h3>
+   <p>De botas country a noches de pop, de bosques misteriosos a cielos llenos de lavanda. Cada era tiene una personalidad propia, y todas juntas forman un viaje inolvidable.</p>
+   <span class="pill">12 ERAS</span><span class="pill">ONE ICONIC JOURNEY</span><span class="pill">MADE FOR SOFI</span>
+   <p style="font-size:11px;color:#cbb9d8">Explora las portadas y escucha fragmentos desde los reproductores oficiales de Spotify.</p>
+  </div>
+ </div>
+</section>
+<section id="eras">
+ <div class="kicker">The albums · the memories · the magic</div><h2>Choose your era</h2><p class="lead">Un recorrido por los álbumes que marcaron cada capítulo. Cada portada abre su música en Spotify.</p>
+ <div class="album-grid">
+  <article class="album"><iframe loading="lazy" src="https://open.spotify.com/embed/album/5eyZZoQEFQWRHkV2xgAeBw?utm_source=generator&theme=0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe><div class="meta"><h3>Debut</h3><p>2006 · Country roots</p></div></article>
+  <article class="album"><iframe loading="lazy" src="https://open.spotify.com/embed/album/4hDok0OAJd57SGIT8xuWJH?utm_source=generator&theme=0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe><div class="meta"><h3>Fearless</h3><p>2008 · Golden dreams</p></div></article>
+  <article class="album"><iframe loading="lazy" src="https://open.spotify.com/embed/album/6Ar2o9KCqcyYF9J0aQP3au?utm_source=generator&theme=0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe><div class="meta"><h3>Speak Now</h3><p>2010 · Speak your truth</p></div></article>
+  <article class="album"><iframe loading="lazy" src="https://open.spotify.com/embed/album/6kZ42qRrzov54LcAk4onW9?utm_source=generator&theme=0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe><div class="meta"><h3>Red</h3><p>2012 · All the feelings</p></div></article>
+  <article class="album"><iframe loading="lazy" src="https://open.spotify.com/embed/album/64LU4c1nfjz1t4VnGhagcg?utm_source=generator&theme=0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe><div class="meta"><h3>1989</h3><p>2014 · City lights</p></div></article>
+  <article class="album"><iframe loading="lazy" src="https://open.spotify.com/embed/album/4fW1sFeE43nuZlAw2xtmC3?utm_source=generator&theme=0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe><div class="meta"><h3>reputation</h3><p>2017 · Own your power</p></div></article>
+  <article class="album"><iframe loading="lazy" src="https://open.spotify.com/embed/album/1NAmidJlEaVgA3MpcPFYGq?utm_source=generator&theme=0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe><div class="meta"><h3>Lover</h3><p>2019 · Pastel daydream</p></div></article>
+  <article class="album"><iframe loading="lazy" src="https://open.spotify.com/embed/album/1pzvBxYgT6OVwJLtHkrdQK?utm_source=generator&theme=0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe><div class="meta"><h3>folklore</h3><p>2020 · The storybook</p></div></article>
+  <article class="album"><iframe loading="lazy" src="https://open.spotify.com/embed/album/40zKHK0aGM4PITqPy5vfQh?utm_source=generator&theme=0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe><div class="meta"><h3>evermore</h3><p>2020 · Golden autumn</p></div></article>
+  <article class="album"><iframe loading="lazy" src="https://open.spotify.com/embed/album/151w1FgRZfnKZA9FEcg9Z3?utm_source=generator&theme=0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe><div class="meta"><h3>Midnights</h3><p>2022 · After midnight</p></div></article>
+  <article class="album"><iframe loading="lazy" src="https://open.spotify.com/embed/album/1Mo4aZ8pdj6L1jx8zSwJnt?utm_source=generator&theme=0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe><div class="meta"><h3>TTPD</h3><p>2024 · The poet</p></div></article>
+  <article class="album"><iframe loading="lazy" src="https://open.spotify.com/embed/album/4a6NzYL1YHRUgx9e3YZI6I?utm_source=generator&theme=0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe><div class="meta"><h3>Showgirl</h3><p>2025 · Spotlight</p></div></article>
+ </div>
+ <p class="lead" style="margin-top:24px;font-size:10px">Los reproductores de Spotify necesitan conexión a internet y pueden pedir iniciar sesión para escuchar canciones completas.</p>
+</section>
+<section id="music">
+ <div class="kicker">The song that gets its own spotlight</div><h2>Summer feels like this.</h2><p class="lead">Un rinconcito especial para una de las favoritas de Sofi.</p>
+ <div class="music-panel">
+  <div class="music-art"></div>
+  <div class="music-info"><div class="kicker" style="text-align:left">Lover · Track 02</div><h3>Cruel Summer</h3><div class="artist">Taylor Swift · 2:58</div>
+   <p>Sube el volumen, dale play y deja que este pequeño momento sea todo tuyo. ♡</p>
+   <iframe class="spotify" src="https://open.spotify.com/embed/track/1BxfuPKGuaTgP7aM0Bbdwr?utm_source=generator&theme=0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+  </div>
+ </div>
+</section>
+<section id="quiz">
+ <div class="kicker">A little Swiftie moment</div><h2>How well do you know Taylor?</h2><p class="lead">Cinco preguntitas para comprobar ese conocimiento Swiftie. ¡Este escenario es tuyo, Sofi!</p>
+ <div class="two-col">
+  <div class="glass"><div style="font-size:35px">🎤 ✨</div><h3>The Swiftie challenge</h3><p>Responde y descubre tu resultado. No hay presión: aquí se viene a disfrutar la música.</p><div class="pill">5 QUESTIONS</div><div class="pill">JUST FOR FUN</div></div>
+  <div class="glass"><div id="quiz-area"><div class="quiz-question" id="question"></div><div class="answers" id="answers"></div><div id="quiz-msg"></div></div><button id="next" onclick="nextQ()" style="display:none;margin-top:12px">NEXT ✦</button></div>
+ </div>
+</section>
+<section>
+ <div class="kicker">Little memories, big feelings</div><h2>A tiny scrapbook</h2><p class="lead">Como una cajita de recuerdos: detalles pequeños que hacen especial este viaje.</p>
+ <div class="glass"><div class="polaroids"><div class="polaroid"><div class="fakephoto">🌷✨</div><span>your kind of magic</span></div><div class="polaroid"><div class="fakephoto">🦋💗</div><span>your own story</span></div></div><p style="text-align:center;margin-bottom:0">Que nunca te falten canciones para cada momento, sueños nuevos y razones para brillar.</p></div>
+</section>
+<section id="letter">
+ <div class="kicker">The last page is yours</div><h2>A letter for Sofi</h2><p class="lead">Toca el sobre para abrir tu última sorpresa.</p>
+ <div class="letter-wrap"><div class="envelope" id="envelope" onclick="openLetter()"><div class="env-body"></div><div class="env-flap"></div><div class="env-heart">♡</div></div>
+ <div class="letter" id="letter-card"><h3>Querida Sofi,</h3>
+  <p>Quería regalarte algo diferente, algo que tuviera un poquito de esa magia que tanto te gusta. Por eso preparé este pequeño universo inspirado en las eras de Taylor, con mucho cariño y pensando en ti.</p>
+  <p>Ojalá nunca te falten canciones que te acompañen, motivos para sonreír, sueños por cumplir y personas que celebren lo increíble que eres. Que cada etapa de tu vida tenga su propia banda sonora y que siempre encuentres algo bonito esperando por ti.</p>
+  <p>Gracias por ser tú. Espero que este detalle te saque una sonrisa y que, cuando vuelvas a verlo, recuerdes que alguien quiso hacer algo especial para ti.</p>
+  <div class="sign">Con mucho cariño,<br>alguien que quiso sorprenderte ♡</div>
+ </div></div>
+</section>
+<section>
+ <div class="kicker">One more secret</div><h2>You've unlocked a secret.</h2><p class="lead">Hay algo más esperando por ti. Porque todo buen universo tiene un easter egg.</p>
+ <div style="text-align:center"><button onclick="secret()">UNLOCK THE LAST SECRET 🔐</button></div>
+ <div class="secretbox" id="secretbox"><div style="font-size:36px">💌 ✨ 🎀</div><h3>Sofi, this is your era.</h3><p style="color:#e6d7ed;line-height:1.9">No necesitas un escenario para brillar. Tu historia es única y todavía quedan muchísimas páginas preciosas por escribir. Que siempre tengas música, magia y motivos para celebrar quién eres. ♡</p><div style="font-size:25px">✦ ♡ ✦</div></div>
+</section>
+<footer><strong>Made with a little stardust, for Sofi.</strong>Una página fan-made, no oficial · Album artwork and music via Spotify embeds · ✦</footer>
+<div id="toast">You found a little easter egg ✨</div>
+<script>
+const starBox=document.getElementById('stars');for(let i=0;i<85;i++){let s=document.createElement('span');s.className='star';s.textContent=Math.random()>.45?'✦':'·';s.style.left=Math.random()*100+'%';s.style.top=Math.random()*100+'%';s.style.fontSize=(8+Math.random()*16)+'px';s.style.animationDelay=(Math.random()*4)+'s';starBox.appendChild(s)}
+function enterExperience(){document.getElementById('intro').classList.add('hide');document.body.style.overflow='auto';document.getElementById('toast').classList.add('show');setTimeout(()=>document.getElementById('toast').classList.remove('show'),2400)}
+document.body.style.overflow='hidden';
+document.addEventListener('keydown',e=>{if(e.key.toLowerCase()==='s'){let t=document.getElementById('toast');t.textContent='You found the secret star ✨';t.classList.add('show');setTimeout(()=>t.classList.remove('show'),2000)}});
+const qs=[
+ {q:'¿Cuál fue el álbum debut de Taylor?',a:['Fearless','Taylor Swift','Speak Now'],c:1,ok:'¡Correcto! Su álbum debut salió en 2006.'},
+ {q:'¿Qué álbum incluye “Cruel Summer”?',a:['Lover','1989','Midnights'],c:0,ok:'¡Sí! Cruel Summer forma parte de Lover.'},
+ {q:'¿Qué álbum tiene una estética de bosque?',a:['reputation','folklore','Red'],c:1,ok:'¡Exacto! folklore llegó con ese universo de bosque.'},
+ {q:'¿En qué álbum está “Anti-Hero”?',a:['evermore','Speak Now','Midnights'],c:2,ok:'¡Muy bien! Anti-Hero está en Midnights.'},
+ {q:'¿Qué álbum llegó en 2024?',a:['The Tortured Poets Department','Lover','Fearless'],c:0,ok:'¡Así es! The Tortured Poets Department.'}
+];let qi=0,score=0,done=false;
+function renderQ(){done=false;document.getElementById('next').style.display='none';document.getElementById('quiz-msg').textContent='';let q=qs[qi];document.getElementById('question').textContent=(qi+1)+' / '+qs.length+' · '+q.q;let a=document.getElementById('answers');a.innerHTML='';q.a.forEach((v,i)=>{let b=document.createElement('button');b.className='answer';b.textContent=v;b.onclick=()=>choose(i);a.appendChild(b)})}
+function choose(i){if(done)return;done=true;let q=qs[qi];document.querySelectorAll('.answer').forEach((b,j)=>{b.disabled=true;if(j===q.c)b.style.borderColor='#a8e9c4';if(j===i&&i!==q.c)b.style.borderColor='#ff9eae'});if(i===q.c)score++;document.getElementById('quiz-msg').textContent=(i===q.c?'🌟 ¡Respuesta correcta! ':'💗 ¡Buen intento! ')+q.ok;document.getElementById('next').style.display='inline-flex';document.getElementById('next').textContent=qi===qs.length-1?'SEE MY RESULT':'NEXT ✦'}
+function nextQ(){if(!done)return;if(qi<qs.length-1){qi++;renderQ()}else{document.getElementById('quiz-area').innerHTML='<h3 style="font:34px Cormorant Garamond;color:#ffe0f0">You did it, Sofi! ✨</h3><p style="color:#e6d7ed">Tu puntuación: '+score+' de '+qs.length+'. '+(score===5?'Swiftie legendaria. 💜':'¡Lo importante es disfrutar cada era! 💗')+'</p>';document.getElementById('next').style.display='none'}}
+function openLetter(){document.getElementById('envelope').classList.add('open');document.getElementById('letter-card').classList.add('show')}
+function secret(){let el=document.getElementById('secretbox');el.classList.toggle('show');if(el.classList.contains('show'))el.scrollIntoView({behavior:'smooth',block:'center'})}
+renderQ();
+</script>
+</body></html>
